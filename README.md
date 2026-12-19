@@ -135,19 +135,6 @@ and medical appointments using a relational database.
 `Java` `JavaFX` `PostgreSQL`
 `Database Design` `SQL`
 
-
----
-
-## Beyond the Code
-
-I'm also interested in entrepreneurship,
-social innovation, and developing technology
-that creates a positive impact.
-
-I believe engineering is not only about building
-systems, but also about understanding problems
-and creating solutions that matter.
-
 ---
 
 ## Let's Connect
