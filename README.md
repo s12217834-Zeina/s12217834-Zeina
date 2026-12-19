@@ -135,15 +135,6 @@ and medical appointments using a relational database.
 `Java` `JavaFX` `PostgreSQL`
 `Database Design` `SQL`
 
-### Digital Vending Machine
-
-**Digital Logic Design**
-
-A digital vending machine implemented using
-finite-state machines and hardware description
-language concepts.
-
-`VHDL` `FSM` `Digital Circuits` `Simulation`
 
 ---
 
